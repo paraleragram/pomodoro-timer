@@ -1,0 +1,4 @@
+pomodoro_data.json
+widget_state.json
+__pycache__/
+*.pyc
